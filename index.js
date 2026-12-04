@@ -38,12 +38,12 @@ console.log(isGreaterOrEqual);
 let isLessOrEqual= 5025<=223;
 console.log(isLessOrEqual);
 
-let BirtYear = 2026
+let BirtYear = 2026;
 
-let CurrentYear=2026
+let CurrentYear=2026;
 
-let MaxChildAge= 9
-let MaxTeenAge=19
+let MaxChildAge= 9;
+let MaxTeenAge= 19;
 
 let AgeOfPerson = CurrentYear - BirtYear;
 console.log("PersonAge" + AgeOfPerson);
@@ -51,11 +51,11 @@ console.log("PersonAge" + AgeOfPerson);
 let isChild= AgeOfPerson <= MaxChildAge && AgeOfPerson >= 0;
 let isTeenAge= AgeOfPerson > MaxChildAge && AgeOfPerson <= MaxTeenAge;
 let isAdult= AgeOfPerson > MaxTeenAge && AgeOfPerson <= 106; //(Why didnt it accept "IsProbablyDead")????
-let IsAnUnbornedPerson = AgeOfPerson <isChild && AgeOfPerson <isChild; //(Why says is true when the current day = then birthday day??
+let IsAnUnbornedPerson = AgeOfPerson <0; //
 let IsProbablyDead= AgeOfPerson >= 106;
 
 console.log("is A Child:" + isChild );
-console.log("isTeenAge:"+isTeenAge)
+console.log("isTeenAge:"+isTeenAge);
 console.log("isAdult:"+isAdult);  // Can I push via Internet or just on local Githube????
 console.log("IsAnUnbornedPerson:"+IsAnUnbornedPerson);
 console.log("IsProbablyDead:"+IsProbablyDead);
